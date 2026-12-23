@@ -1,0 +1,13 @@
+{
+  "facilities_in_source": 20807,
+  "missing_coordinates": 1114,
+  "coordinates_in_another_state": 27,
+  "coordinates_outside_nigeria": 0,
+  "repeated_name_and_type_in_state": 440,
+  "exact_duplicates_removed": 0,
+  "facilities_analysed": 20807,
+  "national_facilities_per_10k": 1.034,
+  "national_people_per_facility": 9666.711,
+  "median_primary_per_10k": 0.863,
+  "median_hospitals_per_100k": 0.625
+}

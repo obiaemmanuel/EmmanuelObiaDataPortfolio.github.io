@@ -1,0 +1,16 @@
+{
+  "plans": 23.0,
+  "required_2024": 30131.2,
+  "required_2025": 29677.9,
+  "funded_2024": 16513.3,
+  "funded_2025": 10894.4,
+  "coverage_2024": 54.805,
+  "coverage_2025": 36.709,
+  "funding_change_pct": -34.027,
+  "countries_with_less_money": 22.0,
+  "median_funding_change_pct": -38.677,
+  "size_vs_coverage_rho": 0.374,
+  "size_vs_coverage_p": 0.086,
+  "rank_agreement_between_sources": 0.981,
+  "rank_agreement_idps_only": 0.953
+}

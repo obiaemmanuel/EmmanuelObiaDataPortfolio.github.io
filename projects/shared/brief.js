@@ -1,0 +1,10 @@
+const NS="http://www.w3.org/2000/svg";
+function el(t,a={},p,txt){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;if(p)p.appendChild(e);return e}
+function svg(id,w,h,label){const b=document.getElementById(id);b.innerHTML="";return el("svg",{viewBox:`0 0 ${w} ${h}`,role:"img","aria-label":label},b)}
+const n0=x=>Math.round(x).toLocaleString("en-GB"),n1=x=>x.toLocaleString("en-GB",{minimumFractionDigits:1,maximumFractionDigits:1}),n2=x=>x.toLocaleString("en-GB",{minimumFractionDigits:2,maximumFractionDigits:2});
+const tipEl=document.body.appendChild(Object.assign(document.createElement("div"),{className:"tip"}));
+function tip(node,lines){const show=e=>{tipEl.replaceChildren(...lines().map((l,i)=>{const d=document.createElement("div");d.textContent=l;if(!i)d.style.fontWeight=650;return d}));tipEl.style.opacity=1;const r=tipEl.getBoundingClientRect(),q=node.getBoundingClientRect();const x=e.clientX||q.x+q.width/2,y=e.clientY||q.y;tipEl.style.left=Math.max(6,Math.min(innerWidth-r.width-6,x+14))+"px";tipEl.style.top=Math.max(6,y-r.height-12)+"px"};
+ node.addEventListener("pointermove",show);node.addEventListener("focus",show);const off=()=>tipEl.style.opacity=0;node.addEventListener("pointerleave",off);node.addEventListener("blur",off)}
+function table(id,rows,cols,sort){const b=document.getElementById(id);let key=sort,dir=-1;const draw=()=>{const r=[...rows].sort((a,c)=>{const x=a[key],y=c[key];if(x==null)return 1;if(y==null)return -1;return (x>y?1:x<y?-1:0)*dir});
+ const t=document.createElement("table"),h=t.createTHead().insertRow();cols.forEach(([k,l])=>{const th=document.createElement("th"),bt=document.createElement("button");bt.textContent=l+(k===key?(dir<0?" ↓":" ↑"):"");bt.onclick=()=>{dir=k===key?-dir:-1;key=k;draw()};th.appendChild(bt);th.setAttribute("aria-sort",k===key?(dir<0?"descending":"ascending"):"none");h.appendChild(th)});
+ const tb=t.createTBody();r.forEach(x=>{const tr=tb.insertRow();cols.forEach(([k,,f])=>tr.insertCell().textContent=x[k]==null?"n/a":f?f(x[k]):x[k])});b.replaceChildren(t)};draw()}

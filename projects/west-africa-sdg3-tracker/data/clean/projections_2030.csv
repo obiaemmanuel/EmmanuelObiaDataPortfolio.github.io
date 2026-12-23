@@ -1,0 +1,113 @@
+iso3,country,indicator,latest_year,latest_value,projected_2030,low_2030,high_2030,target_2030,status,yearly_change_needed_pct,recent_yearly_change_pct,pct_change_since_2015,regional_rank
+BEN,Benin,sh_dyn_mort,2024,74.7,62.193,59.812,67.109,25.0,Off course,-16.676,-2.716,-22.268,10
+BEN,Benin,sh_dyn_nmrt,2024,27.2,24.477,23.665,25.244,12.0,Off course,-12.749,-1.568,-13.376,8
+BEN,Benin,sh_h2o_basw_zs,2024,69.587,71.45,71.13,73.68,99.0,Off course,4.902,0.331,4.447,11
+BEN,Benin,sh_imm_idpt,2024,63.0,63.0,40.271,76.677,90.0,Off course,4.5,-1.073,-14.865,15
+BEN,Benin,sh_mlr_incd_p3,2024,354.25,354.25,196.558,391.6,39.076,Off course,-30.748,-0.981,-9.343,16
+BEN,Benin,sh_sta_mmrt,2023,518.0,447.461,362.627,518.376,70.0,Off course,-24.868,-1.291,-14.521,14
+BEN,Benin,sh_tbs_incd,2024,40.0,30.095,27.734,35.848,12.4,Off course,-17.733,-4.82,-35.484,1
+BFA,Burkina Faso,sh_dyn_mort,2024,74.9,61.729,59.366,66.609,25.0,Off course,-16.713,-3.257,-25.694,11
+BFA,Burkina Faso,sh_dyn_nmrt,2024,23.8,21.305,20.599,21.973,12.0,Off course,-10.786,-1.832,-15.302,7
+BFA,Burkina Faso,sh_h2o_basw_zs,2024,49.999,48.869,48.479,51.67,99.0,Off course,8.167,-0.275,-3.784,16
+BFA,Burkina Faso,sh_imm_idpt,2024,91.0,91.0,80.015,95.127,90.0,Already met,0.0,0.0,0.0,3
+BFA,Burkina Faso,sh_mlr_incd_p3,2024,353.49,353.49,196.136,390.76,41.795,Off course,-29.942,-1.617,-15.423,15
+BFA,Burkina Faso,sh_sta_mmrt,2023,242.0,225.672,182.887,261.437,70.0,Off course,-16.239,-1.859,-26.22,4
+BFA,Burkina Faso,sh_tbs_incd,2024,57.0,50.262,46.32,59.872,13.6,Off course,-21.245,-2.011,-16.176,5
+CIV,Cote d'Ivoire,sh_dyn_mort,2024,64.5,53.562,51.512,57.796,25.0,Off course,-14.612,-3.116,-24.561,7
+CIV,Cote d'Ivoire,sh_dyn_nmrt,2024,27.4,24.561,23.747,25.331,12.0,Off course,-12.856,-1.774,-14.907,9
+CIV,Cote d'Ivoire,sh_h2o_basw_zs,2024,77.247,79.088,78.828,80.881,99.0,Off course,3.625,0.335,3.996,9
+CIV,Cote d'Ivoire,sh_imm_idpt,2024,77.0,77.0,57.001,86.603,90.0,Off course,2.167,-0.482,-2.532,12
+CIV,Cote d'Ivoire,sh_mlr_incd_p3,2024,267.95,267.95,148.674,296.201,24.212,Off course,-33.012,1.212,10.668,9
+CIV,Cote d'Ivoire,sh_sta_mmrt,2023,359.0,280.416,227.252,324.857,70.0,Off course,-20.828,-3.217,-28.911,9
+CIV,Cote d'Ivoire,sh_tbs_incd,2024,99.0,74.49,68.648,88.731,32.4,Off course,-16.986,-5.54,-38.889,8
+CPV,Cabo Verde,sh_dyn_mort,2024,11.1,8.358,8.038,9.019,25.0,Already met,0.0,-6.095,-42.188,1
+CPV,Cabo Verde,sh_dyn_nmrt,2024,8.0,6.452,6.238,6.654,12.0,Already met,0.0,-4.832,-34.959,1
+CPV,Cabo Verde,sh_h2o_basw_zs,2024,92.28,95.595,95.528,96.043,99.0,Off course,1.12,0.762,8.644,1
+CPV,Cabo Verde,sh_imm_idpt,2024,93.0,93.0,84.028,96.248,90.0,Already met,0.0,-0.273,0.0,2
+CPV,Cabo Verde,sh_mlr_incd_p3,2024,0.14,0.14,0.078,0.155,0.005,Off course,-42.614,-13.605,180.0,1
+CPV,Cabo Verde,sh_sta_mmrt,2023,40.0,37.751,30.594,43.734,70.0,Already met,0.0,-0.567,-13.043,1
+CPV,Cabo Verde,sh_tbs_incd,2024,47.0,36.902,34.008,43.957,15.6,Off course,-16.791,-5.924,-39.744,2
+GHA,Ghana,sh_dyn_mort,2024,35.9,27.999,26.927,30.212,25.0,Off course,-5.853,-4.22,-31.619,2
+GHA,Ghana,sh_dyn_nmrt,2024,18.1,15.171,14.668,15.646,12.0,Off course,-6.621,-3.252,-25.514,2
+GHA,Ghana,sh_h2o_basw_zs,2024,89.922,94.011,93.922,94.612,99.0,Off course,1.513,1.033,11.523,2
+GHA,Ghana,sh_imm_idpt,2024,95.0,95.0,88.268,97.346,90.0,Already met,0.0,0.2,6.742,1
+GHA,Ghana,sh_mlr_incd_p3,2024,195.77,195.77,108.624,216.411,27.599,Off course,-27.857,-3.828,-29.066,7
+GHA,Ghana,sh_sta_mmrt,2023,234.0,190.228,154.162,220.376,70.0,Off course,-15.836,-3.451,-24.516,2
+GHA,Ghana,sh_tbs_incd,2024,126.0,107.331,98.914,127.852,32.0,Off course,-20.421,-2.661,-21.25,9
+GIN,Guinea,sh_dyn_mort,2024,92.1,78.374,75.374,84.57,25.0,Off course,-19.534,-2.214,-18.997,14
+GIN,Guinea,sh_dyn_nmrt,2024,29.8,27.126,26.227,27.977,12.0,Off course,-14.067,-1.309,-11.573,12
+GIN,Guinea,sh_h2o_basw_zs,2024,74.192,80.511,80.265,82.21,99.0,Off course,4.135,1.253,17.463,10
+GIN,Guinea,sh_imm_idpt,2024,63.0,63.0,40.271,76.677,90.0,Off course,4.5,1.391,31.25,15
+GIN,Guinea,sh_mlr_incd_p3,2024,286.08,286.08,158.733,316.243,38.439,Off course,-28.433,-3.662,-25.576,11
+GIN,Guinea,sh_sta_mmrt,2023,494.0,413.236,334.89,478.727,70.0,Off course,-24.357,-3.256,-23.053,12
+GIN,Guinea,sh_tbs_incd,2024,178.0,177.488,163.569,211.422,35.4,Off course,-23.599,0.041,0.565,13
+GMB,Gambia,sh_dyn_mort,2024,42.4,34.439,33.121,37.162,25.0,Off course,-8.428,-3.629,-28.014,5
+GMB,Gambia,sh_dyn_nmrt,2024,23.0,19.851,19.193,20.473,12.0,Off course,-10.276,-2.574,-20.69,6
+GMB,Gambia,sh_h2o_basw_zs,2024,87.103,89.815,89.671,90.795,99.0,Off course,1.983,0.605,6.388,4
+GMB,Gambia,sh_imm_idpt,2024,80.0,80.0,61.299,88.537,90.0,Off course,1.667,-1.891,-17.526,11
+GMB,Gambia,sh_mlr_incd_p3,2024,75.44,75.44,41.858,83.394,20.251,Off course,-19.683,-6.492,-62.748,4
+GMB,Gambia,sh_sta_mmrt,2023,354.0,257.763,208.893,298.614,70.0,Off course,-20.669,-4.963,-32.827,7
+GMB,Gambia,sh_tbs_incd,2024,138.0,117.708,108.477,140.213,34.6,Off course,-20.592,-2.449,-20.231,11
+GNB,Guinea-Bissau,sh_dyn_mort,2024,67.3,55.244,53.129,59.611,25.0,Off course,-15.215,-3.375,-26.528,8
+GNB,Guinea-Bissau,sh_dyn_nmrt,2024,32.0,28.076,27.146,28.956,12.0,Off course,-15.081,-2.219,-18.159,13
+GNB,Guinea-Bissau,sh_h2o_basw_zs,2024,61.808,62.471,62.104,65.06,99.0,Off course,6.199,0.164,2.292,14
+GNB,Guinea-Bissau,sh_imm_idpt,2024,68.0,68.0,45.695,80.404,90.0,Off course,3.667,-1.845,-20.93,13
+GNB,Guinea-Bissau,sh_mlr_incd_p3,2024,110.13,110.13,61.106,121.742,8.959,Off course,-34.175,2.154,22.927,5
+GNB,Guinea-Bissau,sh_sta_mmrt,2023,505.0,411.484,333.471,476.697,70.0,Off course,-24.595,-2.35,-19.968,13
+GNB,Guinea-Bissau,sh_tbs_incd,2024,176.0,161.412,148.753,192.272,41.8,Off course,-21.306,-2.045,-15.789,12
+LBR,Liberia,sh_dyn_mort,2024,86.4,83.95,80.736,90.586,25.0,Off course,-18.672,-0.93,-7.296,12
+LBR,Liberia,sh_dyn_nmrt,2024,32.9,32.211,31.144,33.221,12.0,Off course,-15.473,-0.346,-3.235,15
+LBR,Liberia,sh_h2o_basw_zs,2024,78.828,82.351,82.123,83.921,99.0,Off course,3.362,0.678,8.351,7
+LBR,Liberia,sh_imm_idpt,2024,83.0,83.0,65.908,90.41,90.0,Within reach,1.167,1.355,27.692,9
+LBR,Liberia,sh_mlr_incd_p3,2024,172.34,172.34,95.624,190.511,31.813,Off course,-24.542,-7.005,-45.827,6
+LBR,Liberia,sh_sta_mmrt,2023,628.0,531.145,430.445,615.323,70.0,Off course,-26.907,-2.011,-19.898,15
+LBR,Liberia,sh_tbs_incd,2024,207.0,165.967,152.951,197.698,57.8,Off course,-19.154,-3.648,-28.374,14
+MLI,Mali,sh_dyn_mort,2024,73.0,55.325,53.206,59.698,25.0,Off course,-16.356,-4.442,-33.455,9
+MLI,Mali,sh_dyn_nmrt,2024,28.0,23.812,23.023,24.559,12.0,Off course,-13.17,-2.558,-20.904,10
+MLI,Mali,sh_h2o_basw_zs,2024,86.363,92.015,91.899,92.8,99.0,Off course,2.106,1.45,17.59,5
+MLI,Mali,sh_imm_idpt,2024,82.0,82.0,64.335,89.792,90.0,Off course,1.333,0.827,17.143,10
+MLI,Mali,sh_mlr_incd_p3,2024,346.22,346.22,192.103,382.724,38.171,Off course,-30.754,-1.759,-9.298,14
+MLI,Mali,sh_sta_mmrt,2023,367.0,295.842,239.753,342.728,70.0,Off course,-21.077,-3.416,-25.102,10
+MLI,Mali,sh_tbs_incd,2024,51.0,44.486,40.997,52.991,12.6,Off course,-20.786,-2.325,-19.048,4
+MRT,Mauritania,sh_dyn_mort,2024,36.9,30.37,29.207,32.771,25.0,Off course,-6.283,-3.116,-24.847,4
+MRT,Mauritania,sh_dyn_nmrt,2024,20.8,18.031,17.433,18.596,12.0,Off course,-8.76,-2.267,-18.75,3
+MRT,Mauritania,sh_h2o_basw_zs,2024,77.285,84.284,84.076,85.712,99.0,Off course,3.619,1.531,20.915,8
+MRT,Mauritania,sh_imm_idpt,2024,86.0,86.0,70.866,92.224,90.0,Within reach,0.667,1.2,17.808,7
+MRT,Mauritania,sh_mlr_incd_p3,2024,69.55,69.55,38.59,76.883,7.355,Off course,-31.233,-4.313,-5.438,3
+MRT,Mauritania,sh_sta_mmrt,2023,381.0,315.292,255.516,365.261,70.0,Off course,-21.498,-2.502,-18.763,11
+MRT,Mauritania,sh_tbs_incd,2024,65.0,44.807,41.293,53.373,21.4,Off course,-16.903,-5.208,-39.252,6
+NER,Niger,sh_dyn_mort,2024,110.7,99.739,95.921,107.624,25.0,Off course,-21.963,-1.255,-11.722,15
+NER,Niger,sh_dyn_nmrt,2024,32.8,31.041,30.012,32.014,12.0,Off course,-15.43,-0.449,-4.928,14
+NER,Niger,sh_h2o_basw_zs,2024,53.427,57.442,57.06,60.157,99.0,Off course,7.595,0.68,12.911,15
+NER,Niger,sh_imm_idpt,2024,86.0,86.0,70.866,92.224,90.0,Within reach,0.667,0.291,2.381,7
+NER,Niger,sh_mlr_incd_p3,2024,305.14,305.14,169.309,337.312,40.49,Off course,-28.582,-3.375,-24.638,13
+NER,Niger,sh_sta_mmrt,2023,350.0,272.928,221.184,316.182,70.0,Off course,-20.54,-3.755,-26.004,6
+NER,Niger,sh_tbs_incd,2024,86.0,90.908,83.778,108.288,19.6,Off course,-21.844,-2.03,-12.245,7
+NGA,Nigeria,sh_dyn_mort,2024,115.6,113.762,109.407,122.755,25.0,Off course,-22.525,-0.141,-1.868,16
+NGA,Nigeria,sh_dyn_nmrt,2024,39.0,39.0,37.707,40.222,12.0,Off course,-17.835,0.382,2.632,16
+NGA,Nigeria,sh_h2o_basw_zs,2024,82.249,88.992,88.838,90.043,99.0,Off course,2.792,1.599,20.738,6
+NGA,Nigeria,sh_imm_idpt,2024,67.0,67.0,44.566,79.676,90.0,Off course,3.833,2.282,59.524,14
+NGA,Nigeria,sh_mlr_incd_p3,2024,294.25,294.25,163.267,325.274,28.381,Off course,-32.28,0.53,3.679,12
+NGA,Nigeria,sh_sta_mmrt,2023,993.0,842.043,682.4,975.493,70.0,Off course,-31.538,-1.595,-14.983,16
+NGA,Nigeria,sh_tbs_incd,2024,219.0,219.0,201.825,260.871,43.8,Off course,-23.528,0.0,0.0,15
+SEN,Senegal,sh_dyn_mort,2024,36.5,27.427,26.377,29.595,25.0,Off course,-6.112,-3.82,-30.077,3
+SEN,Senegal,sh_dyn_nmrt,2024,20.9,17.251,16.679,17.791,12.0,Off course,-8.833,-1.973,-17.717,4
+SEN,Senegal,sh_h2o_basw_zs,2024,88.044,92.723,92.617,93.444,99.0,Off course,1.826,1.158,13.386,3
+SEN,Senegal,sh_imm_idpt,2024,91.0,91.0,80.015,95.127,90.0,Already met,0.0,-0.027,2.247,3
+SEN,Senegal,sh_mlr_incd_p3,2024,36.78,36.78,20.408,40.658,6.927,Off course,-24.29,-3.98,-46.903,2
+SEN,Senegal,sh_sta_mmrt,2023,237.0,162.125,131.387,187.819,70.0,Off course,-15.989,-5.367,-33.613,3
+SEN,Senegal,sh_tbs_incd,2024,132.0,120.176,110.752,143.153,33.0,Off course,-20.63,-2.619,-20.0,10
+SLE,Sierra Leone,sh_dyn_mort,2024,90.5,72.989,70.195,78.759,25.0,Off course,-19.298,-4.094,-33.845,13
+SLE,Sierra Leone,sh_dyn_nmrt,2024,28.3,25.27,24.432,26.062,12.0,Off course,-13.324,-2.017,-16.765,11
+SLE,Sierra Leone,sh_h2o_basw_zs,2024,68.079,74.39,74.091,76.466,99.0,Off course,5.153,1.168,18.256,12
+SLE,Sierra Leone,sh_imm_idpt,2024,91.0,91.0,80.015,95.127,90.0,Already met,0.0,0.755,5.814,3
+SLE,Sierra Leone,sh_mlr_incd_p3,2024,282.67,282.67,156.841,312.473,36.782,Off course,-28.814,-3.104,-23.15,10
+SLE,Sierra Leone,sh_sta_mmrt,2023,354.0,220.767,178.912,255.755,70.0,Off course,-20.669,-8.966,-51.507,7
+SLE,Sierra Leone,sh_tbs_incd,2024,372.0,329.662,303.808,392.69,89.2,Off course,-21.18,-1.99,-16.592,16
+TGO,Togo,sh_dyn_mort,2024,56.1,46.214,44.444,49.867,25.0,Off course,-12.603,-3.183,-25.399,6
+TGO,Togo,sh_dyn_nmrt,2024,22.6,20.23,19.559,20.864,12.0,Off course,-10.013,-1.85,-15.356,5
+TGO,Togo,sh_h2o_basw_zs,2024,64.786,68.347,68.008,70.72,99.0,Off course,5.702,0.537,8.874,13
+TGO,Togo,sh_imm_idpt,2024,90.0,90.0,78.088,94.559,90.0,Already met,0.0,0.755,9.756,6
+TGO,Togo,sh_mlr_incd_p3,2024,249.25,249.25,138.298,275.53,37.235,Off course,-27.157,-4.225,-33.06,8
+TGO,Togo,sh_sta_mmrt,2023,349.0,257.461,208.649,298.265,70.0,Off course,-20.508,-3.455,-25.745,5
+TGO,Togo,sh_tbs_incd,2024,48.0,46.651,42.993,55.571,12.4,Off course,-20.195,-3.281,-22.581,3

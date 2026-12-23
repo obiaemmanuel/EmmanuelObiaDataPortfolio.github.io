@@ -1,0 +1,8 @@
+indicator,no change,trend 5y,trend 10y,damped 10y,chosen
+sh_dyn_mort,12.728,2.633,3.826,4.458,trend 5y
+sh_dyn_nmrt,2.984,0.619,0.801,1.045,trend 5y
+sh_h2o_basw_zs,5.091,0.719,0.943,1.97,trend 5y
+sh_imm_idpt,6.025,10.274,7.314,6.715,no change
+sh_mlr_incd_p3,45.705,79.353,55.882,51.802,no change
+sh_sta_mmrt,94.5,54.535,71.317,73.299,trend 5y
+sh_tbs_incd,21.838,7.433,9.952,11.761,trend 5y

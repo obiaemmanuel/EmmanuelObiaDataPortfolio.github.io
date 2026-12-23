@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>West Africa SDG 3 tracker</title><meta name="description" content="Progress of 16 West African countries towards seven health targets for 2030"><link rel="stylesheet" href="../shared/brief.css"></head><body><div class="wrap">
+<div class="top"><a href="../../index.html">Emmanuel Ginika Obia, portfolio</a></div>
+<h1>No unmet health target in West Africa is on course for 2030</h1>
+<p class="lead">Seven health and water indicators for 16 countries, projected to 2030 with whichever method best predicted past values. Of 112 country targets, 9 are already met, 3 are within reach and 100 are off course.</p>
+<div class="kpis" id="k"></div>
+<section class="panel"><h2>Where each country stands</h2><p class="sub">Select any cell to see its trend below.</p><div class="key"><span>✓ Already met</span><span>~ Within reach: the target is inside the likely range</span><span>✕ Off course</span></div><div class="scroll" id="hm"></div></section>
+<section class="panel"><h2 id="ct"></h2><p class="sub" id="cs"></p><div class="ctl"><label>Country<select id="cc"></select></label><label>Indicator<select id="ci"></select></label></div>
+<div class="key"><span><i style="background:var(--c1)"></i>Published</span><span><i style="background:var(--c2)"></i>Projected</span><span><i style="background:var(--band)"></i>Likely range in 2030 (80%)</span></div><div id="ch"></div></section>
+<section class="panel"><h2>How the projection method was chosen</h2><p class="sub">Each method was given only past data and asked to predict six years ahead, from five different starting years. The table shows the average miss, in each indicator's own unit. The smallest miss won. For malaria and vaccine coverage, assuming no change beat every trend line.</p><div class="scroll" id="bt"></div></section>
+<section class="panel"><h2>All projections</h2><div class="scroll" id="tb"></div></section>
+<section class="notes"><h2>How to read this</h2><ul>
+<li>These are straight continuations of recent trends. They do not know about new vaccines, funding cuts or conflict.</li>
+<li>The published figures are themselves UN and WHO estimates, not direct counts, and past years get revised. The test uses today's version of past data, so real errors would be larger.</li>
+<li>In testing, the 80% range held the true value 74% to 78% of the time, so it is slightly too narrow.</li>
+<li>The maternal target of 70 is a global average. The SDG framework asks each country to stay below 140. Judged on 140, only Cabo Verde meets it today, and only Senegal's likely range reaches it by 2030.</li>
+<li>Tuberculosis and malaria targets are cuts of 80% and 90% from 2015. Cabo Verde's malaria level was already close to zero, so its status there says little.</li>
+<li>Basic drinking water stands in for the stricter safely managed measure, which has patchier data in the region. The target used is 99%.</li></ul>
+<h2>Sources and code</h2><p>World Bank World Development Indicators, October 2026 copy published by Gapminder's Open Numbers, drawing on UN IGME, WHO, UNICEF and JMP estimates. <a href="policy-brief.pdf">Two page policy brief (PDF)</a>. <a href="https://github.com/obiaemmanuel/EmmanuelObiaDataPortfolio.github.io/tree/main/projects/west-africa-sdg3-tracker">Code, SQL, data and method</a></p></section>
+</div><script src="data.js"></script><script src="../shared/brief.js"></script>
+<script>
+const R=DATA.res,I=DATA.ind,by=(c,i)=>R.find(r=>r.iso3==c&&r.indicator==i),C=[...new Map(R.map(r=>[r.iso3,r.country]))].sort((a,b)=>a[1]<b[1]?-1:1);let cur=["NGA","sh_dyn_mort"];const IC={"Already met":"✓","On course":"✓","Within reach":"~","Off course":"✕"},CL={"Already met":"var(--good)","Within reach":"var(--warn)","Off course":"var(--ink2)"};
+const f=x=>x>=100?n0(x):n1(x);
+document.getElementById("k").innerHTML=[["9 of 112","country targets already met, four of them in Cabo Verde"],["1 in 9","children in Nigeria, roughly, die before age five (115.6 per 1,000), the highest rate of the 16"],["993","maternal deaths per 100,000 births in Nigeria in 2023. The next highest is Liberia, at 628"],["+25 points","rise in Nigeria's DTP3 vaccine coverage since 2015, from 42% to 67%"]].map(k=>'<div class="kpi"><b>'+k[0]+'</b><span>'+k[1]+'</span></div>').join("");
+(()=>{const t=document.createElement("table"),h=t.createTHead().insertRow();["Country",...I.map(i=>i.indicator_name)].forEach(x=>{const e=document.createElement("th");e.textContent=x;e.style.whiteSpace="normal";h.appendChild(e)});const b=t.createTBody();C.forEach(([c,n])=>{const r=b.insertRow();r.insertCell().textContent=n;I.forEach(i=>{const d=by(c,i.indicator),k=r.insertCell(),u=document.createElement("button");u.className="st";u.dataset.i=IC[d.status];u.textContent=f(d.latest_value);u.setAttribute("aria-label",n+", "+i.indicator_name+", "+d.status+", "+f(d.latest_value));if(d.status!="Off course"){k.style.boxShadow="inset 0 -3px "+CL[d.status]}u.onclick=()=>{cur=[c,i.indicator];draw();document.getElementById("ct").scrollIntoView({behavior:"smooth",block:"center"})};tip(u,()=>[n+": "+i.indicator_name,d.status,"Latest "+f(d.latest_value)+" ("+d.latest_year+")","Target "+f(d.target_2030)]);k.appendChild(u)})});document.getElementById("hm").appendChild(t)})();
+const cc=document.getElementById("cc"),ci=document.getElementById("ci");C.forEach(c=>cc.add(new Option(c[1],c[0])));I.forEach(i=>ci.add(new Option(i.indicator_name,i.indicator)));cc.onchange=ci.onchange=()=>{cur=[cc.value,ci.value];draw()};
+function draw(){cc.value=cur[0];ci.value=cur[1];const d=by(...cur),i=I.find(i=>i.indicator==cur[1]),s=DATA.series.filter(s=>s.iso3==cur[0]&&s.indicator==cur[1]).sort((a,b)=>a.year-b.year);
+ document.getElementById("ct").textContent=d.country+": "+i.indicator_name.toLowerCase().replace("dtp3","DTP3");
+ document.getElementById("cs").textContent=d.status+". "+f(d.latest_value)+" "+i.unit+" in "+d.latest_year+", projected "+f(d.projected_2030)+" in 2030, against a target of "+f(d.target_2030)+".";
+ const W=Math.max(700,[...document.querySelectorAll(".wrap>.panel")][0].clientWidth-42),H=380,L=54,T=14,B=34,g=svg("ch",W,H,d.country+" "+i.indicator_name),pct=i.unit[0]=="%",mx=pct?100:Math.max(...s.map(x=>x.value),d.high_2030,d.target_2030)*1.08,X=y=>L+(y-2000)/30*(W-L-130),Y=v=>T+(1-v/mx)*(H-T-B);
+ const st=[1,2,5,10,20,25,50,100,200,250,500].find(q=>mx/q<=6)||mx/4;for(let v=0;v<=mx;v+=st){el("line",{x1:L,x2:X(2030),y1:Y(v),y2:Y(v),stroke:"var(--line)"},g);el("text",{x:L-8,y:Y(v)+4,"text-anchor":"end",class:"m"},g,n0(v))}
+ [2000,2005,2010,2015,2020,2025,2030].forEach(y=>el("text",{x:X(y),y:H-10,"text-anchor":"middle",class:"m"},g,y));
+ const o=s.filter(x=>x.kind=="observed"),p=[o[o.length-1],...s.filter(x=>x.kind=="projected")],ln=a=>"M"+a.map(x=>X(x.year).toFixed(1)+" "+Y(x.value).toFixed(1)).join("L");
+ el("path",{d:"M"+X(d.latest_year)+" "+Y(d.latest_value)+"L"+X(2030)+" "+Y(d.high_2030)+"L"+X(2030)+" "+Y(d.low_2030)+"Z",fill:"var(--band)",opacity:.8},g);
+ el("line",{x1:L,x2:X(2030),y1:Y(d.target_2030),y2:Y(d.target_2030),stroke:"var(--ink)","stroke-width":1.5,"stroke-dasharray":"2 4"},g);
+ el("path",{d:ln(o),fill:"none",stroke:"var(--c1)","stroke-width":2.5},g);el("path",{d:ln(p),fill:"none",stroke:"var(--c2)","stroke-width":2.5},g);
+ let ya=Y(d.projected_2030)+4,yb=Y(d.target_2030)+4;if(Math.abs(ya-yb)<17){if(ya<=yb){ya-=9;yb=ya+18}else{yb-=9;ya=yb+18}}el("text",{x:X(2030)+10,y:ya},g,"Projected "+f(d.projected_2030));el("text",{x:X(2030)+10,y:yb},g,"Target "+f(d.target_2030));
+ const cr=el("line",{y1:T,y2:H-B,stroke:"var(--mute)",opacity:0},g);[...o,...p.slice(1)].forEach(x=>{const r=el("rect",{x:X(x.year)-13,y:T,width:26,height:H-T-B,fill:"transparent"},g);tip(r,()=>[String(x.year),f(x.value)+" "+i.unit,x.kind=="observed"?"Published":"Projected"]);r.addEventListener("pointerenter",()=>{cr.setAttribute("x1",X(x.year));cr.setAttribute("x2",X(x.year));cr.setAttribute("opacity",1)});r.addEventListener("pointerleave",()=>cr.setAttribute("opacity",0))})}
+draw();const nm=Object.fromEntries(I.map(i=>[i.indicator,i.indicator_name]));
+table("bt",DATA.score.map(s=>({...s,name:nm[s.indicator]})),[["name","Indicator"],["no change","No change",n2],["trend 5y","5 year trend",n2],["trend 10y","10 year trend",n2],["damped 10y","Fading 10 year trend",n2],["chosen","Used"]],"name");
+table("tb",R.map(r=>({...r,name:nm[r.indicator]})),[["country","Country"],["name","Indicator"],["latest_value","Latest",f],["latest_year","Year"],["projected_2030","2030 projection",f],["low_2030","Low",f],["high_2030","High",f],["target_2030","Target",f],["status","Status"]],"country");
+</script></body></html>

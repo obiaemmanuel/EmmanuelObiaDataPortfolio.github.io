@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nigeria health facility gap</title><meta name="description" content="State level map of public health facilities against population in Nigeria"><link rel="stylesheet" href="../shared/brief.css"></head><body><div class="wrap">
+<div class="top"><a href="../../index.html">Emmanuel Ginika Obia, portfolio</a></div>
+<h1>Lagos is short of public clinics for its people. In Borno the problem is distance.</h1>
+<p class="lead">Nigeria's public health facilities compared with state population and land area, using a geolocated list of 20,807 facilities published in 2019. The map shows which states fall behind, and which kind of gap each one has.</p>
+<div class="kpis" id="k"></div>
+<div class="two"><section class="panel"><h2 id="mt"></h2><p class="sub">Darker means a wider gap. Select a state for its details.</p>
+<div class="ctl"><label>Measure<select id="ms"></select></label></div><div class="key" id="mk"></div><div id="map"></div></section>
+<section class="panel det"><h2 id="dn"></h2><p class="sub" id="dz"></p><dl id="dd"></dl></section></div>
+<section class="panel"><h2>Two different gaps need two different responses</h2><p class="sub">Each dot is a state. Up means more people for every facility. Right means a wider area for each facility to serve. Lines mark the middle state on each measure.</p><div id="sc"></div></section>
+<section class="panel"><h2>All states</h2><p class="sub">Select a heading to sort.</p><div class="scroll" id="tb"></div></section>
+<section class="notes"><h2>How to read this</h2><ul>
+<li>The list covers public facilities only. Lagos has a large private sector, so its true access is better than these figures suggest.</li>
+<li>A listed facility may not be open, staffed or stocked. In Borno especially, conflict has closed or damaged many, and this list does not record that.</li>
+<li>Population is the National Population Commission projection for 2019, chosen to match the year of the facility list. It is projected from the 2006 census.</li>
+<li>Catchment radius assumes facilities are spread evenly across a state. They are not, so treat it as a comparison between states and not as real travel distance.</li>
+<li>1,114 facilities have no coordinates and 27 plot in a different state from the one listed. All are counted under their listed state.</li></ul>
+<h2>Sources and code</h2><p>Facilities: KEMRI Wellcome Trust and WHO list, Maina and others (2019), Scientific Data, through the afrihealthsites package. Population: National Bureau of Statistics, Demographic Statistics Bulletin 2020, Annex 1. Boundaries: geoBoundaries. <a href="https://github.com/obiaemmanuel/EmmanuelObiaDataPortfolio.github.io/tree/main/projects/nigeria-health-facility-gap">Code, data and method</a></p></section>
+</div><script src="data.js"></script><script src="../shared/brief.js"></script>
+<script>
+const S=DATA.states,Q=DATA.summary;let sel="Borno";
+const M={people_per_facility:["People for each public facility",n0,"people"],avg_catchment_radius_km:["Average catchment radius for each facility",n1,"km"],hospitals_per_100k:["Public hospitals for every 100,000 people",n2,"hospitals"]};
+const kp=[[n0(Q.national_people_per_facility),"people for each public facility, national average"],[n0(S.find(s=>s.state=="Lagos").people_per_facility),"people for each public facility in Lagos, the highest of any state"],[n1(S.find(s=>s.state=="Borno").avg_catchment_radius_km)+" km","average catchment radius in Borno, the widest of any state"],[n0(S.reduce((a,s)=>a+s.extra_primary_to_reach_median,0)),"more primary facilities would lift 18 states to the level of the middle state"]];
+document.getElementById("k").innerHTML=kp.map(k=>'<div class="kpi"><b>'+k[0]+'</b><span>'+k[1]+'</span></div>').join("");
+const ms=document.getElementById("ms");for(const k in M)ms.add(new Option(M[k][0],k));ms.onchange=map;
+function map(){const k=ms.value,[t,f,u]=M[k],lowBad=k=="hospitals_per_100k";document.getElementById("mt").textContent=t;
+ const v=S.map(s=>s[k]).sort((a,b)=>a-b),cut=[.2,.4,.6,.8].map(q=>v[Math.floor(q*v.length)]);
+ const cls=x=>{let i=cut.filter(c=>x>=c).length;return lowBad?4-i:i},fill=i=>"var(--b"+(i+1)+")";
+ const ed=[v[0],...cut,v[36]];let key=[0,1,2,3,4].map(i=>[f(ed[i])+" to "+f(ed[i+1]),lowBad?4-i:i]);
+ document.getElementById("mk").innerHTML=key.map(([l,i])=>'<span><i style="background:'+fill(i)+'"></i>'+l+'</span>').join("");
+ const W=640,x0=2.6,y1=13.95,z=52,g=svg("map",W,520,t+" by state"),pt=([x,y])=>((x-x0)*z*.99).toFixed(1)+" "+((y1-y)*z).toFixed(1);
+ const top=[];S.forEach(s=>{const d=DATA.shapes[s.state].map(r=>"M"+r.map(pt).join("L")+"Z").join("");const p=el("path",{d,fill:fill(cls(s[k])),stroke:s.state==sel?"var(--c2)":"var(--s)","stroke-width":s.state==sel?3:1.2,tabindex:0,role:"button","aria-label":s.state+", "+f(s[k])+" "+u,style:"cursor:pointer"},g);if(s.state==sel)top.push(p);
+  tip(p,()=>[s.state,f(s[k])+" "+u]);const go=()=>{sel=s.state;map()};p.onclick=go;p.onkeydown=e=>{if(e.key=="Enter")go()}});top.forEach(p=>g.appendChild(p));det()}
+function det(){const s=S.find(s=>s.state==sel);document.getElementById("dn").textContent=s.state;document.getElementById("dz").textContent=s.zone+". "+{Crowded:"Too few facilities for its people.",Far:"Facilities are far apart.","Crowded and far":"Too few facilities for its people, and far apart.",Neither:"Better than the middle state on both measures."}[s.gap_type];
+ document.getElementById("dd").innerHTML=[["Population, 2019",n0(s.population_2019)],["Public facilities",n0(s.facilities)],["Hospitals",n0(s.hospitals)],["Health centres and clinics",n0(s.centres)],["Health posts and dispensaries",n0(s.posts)],["People for each facility",n0(s.people_per_facility)],["Facilities for every 10,000 people",n2(s.facilities_per_10k)],["Average catchment radius",n1(s.avg_catchment_radius_km)+" km"],["Extra primary facilities to match the middle state",n0(s.extra_primary_to_reach_median)],["Extra hospitals to match the middle state",n0(s.extra_hospitals_to_reach_median)]].map(r=>"<dt>"+r[0]+"</dt><dd>"+r[1]+"</dd>").join("")}
+map();
+(()=>{const W=Math.max(700,[...document.querySelectorAll(".wrap>.panel")][0].clientWidth-42),H=430,L=64,B=46,g=svg("sc",W,H,"People per facility against catchment radius by state");const X=v=>L+(v-1.5)/6.5*(W-L-90),Y=v=>12+(1-(Math.log(v/4000)/Math.log(56000/4000)))*(H-B-12);
+ [5000,10000,20000,50000].forEach(v=>{el("line",{x1:L,x2:W-20,y1:Y(v),y2:Y(v),stroke:"var(--line)"},g);el("text",{x:L-8,y:Y(v)+4,"text-anchor":"end",class:"m"},g,n0(v))});
+ [2,3,4,5,6,7,8].forEach(v=>el("text",{x:X(v),y:H-B+18,"text-anchor":"middle",class:"m"},g,v+" km"));el("text",{x:(L+W)/2,y:H-6,"text-anchor":"middle",class:"m"},g,"Average catchment radius");el("text",{x:L,y:4,class:"m"},g,"People for each facility (log scale)");
+ const md=k=>S.map(s=>s[k]).sort((a,b)=>a-b)[18];el("line",{x1:X(md("avg_catchment_radius_km")),x2:X(md("avg_catchment_radius_km")),y1:12,y2:H-B,stroke:"var(--mute)"},g);el("line",{x1:L,x2:W-20,y1:Y(md("people_per_facility")),y2:Y(md("people_per_facility")),stroke:"var(--mute)"},g);
+ const lab=["Lagos","Abia","Borno","Kebbi","Yobe","Taraba","Kano","FCT","Nasarawa","Niger","Osun","Edo"];S.forEach(s=>{const x=X(s.avg_catchment_radius_km),y=Y(s.people_per_facility);el("circle",{cx:x,cy:y,r:6,fill:"var(--c1)",stroke:"var(--s)","stroke-width":2},g);if(lab.includes(s.state))el("text",{x:x+10,y:y+4},g,s.state);const h=el("circle",{cx:x,cy:y,r:14,fill:"transparent",tabindex:0,"aria-label":s.state},g);tip(h,()=>[s.state,n0(s.people_per_facility)+" people for each facility",n1(s.avg_catchment_radius_km)+" km average radius"])})})();
+table("tb",S,[["state","State"],["zone","Zone"],["population_2019","Population",n0],["facilities","Facilities",n0],["hospitals","Hospitals",n0],["people_per_facility","People per facility",n0],["hospitals_per_100k","Hospitals per 100,000",n2],["avg_catchment_radius_km","Radius, km",n1],["extra_primary_to_reach_median","Extra primary to match middle",n0]],"people_per_facility");
+</script></body></html>

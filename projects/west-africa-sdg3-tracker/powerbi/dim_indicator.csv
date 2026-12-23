@@ -1,0 +1,8 @@
+indicator,indicator_name,unit,sdg,direction,target_rule,target_value
+sh_dyn_mort,Under-5 mortality,"deaths per 1,000 live births",3.2,down,absolute,25.0
+sh_dyn_nmrt,Newborn mortality,"deaths per 1,000 live births",3.2,down,absolute,12.0
+sh_sta_mmrt,Maternal mortality,"deaths per 100,000 live births",3.1,down,absolute,70.0
+sh_tbs_incd,Tuberculosis incidence,"new cases per 100,000 people",3.3,down,cut from 2015,0.8
+sh_mlr_incd_p3,Malaria incidence,"new cases per 1,000 people at risk",3.3,down,cut from 2015,0.9
+sh_imm_idpt,DTP3 vaccine coverage,% of children aged 12 to 23 months,3.b,up,absolute,90.0
+sh_h2o_basw_zs,Basic drinking water,% of population,6.1 proxy,up,absolute,99.0
