@@ -20,3 +20,4 @@ th{white-space:normal;font-weight:600;color:var(--ink2);vertical-align:bottom}th
 .top{font-size:15px}
 #db,#ng,#ch,#sc{overflow-x:auto}#db svg,#ng svg,#ch svg,#sc svg{min-width:700px}
 #sc{padding-top:14px}
+:root{--c3:#00b894}@media (prefers-color-scheme:dark){:root{--c3:#00a888}}.cs{overflow-x:auto}.cs svg{min-width:660px}

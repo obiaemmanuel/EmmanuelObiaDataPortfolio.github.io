@@ -1,0 +1,174 @@
+country,year,eid_coverage
+Cameroon,2010,25
+Cameroon,2011,33
+Cameroon,2012,40
+Cameroon,2013,38
+Cameroon,2014,48
+Cameroon,2015,44
+Cameroon,2016,71
+Cameroon,2017,70
+Cameroon,2018,79
+Cameroon,2019,74
+Cameroon,2020,70
+Cameroon,2021,64
+Cameroon,2022,71
+Cameroon,2023,69
+Cameroon,2024,49
+Cameroon,2025,40
+Ghana,2010,<1
+Ghana,2011,11
+Ghana,2012,9
+Ghana,2013,19
+Ghana,2014,16
+Ghana,2015,21
+Ghana,2016,32
+Ghana,2017,48
+Ghana,2018,57
+Ghana,2019,61
+Ghana,2020,45
+Ghana,2021,27
+Ghana,2022,27
+Ghana,2023,29
+Ghana,2024,28
+Ghana,2025,52
+Kenya,2010,67
+Kenya,2011,42
+Kenya,2012,43
+Kenya,2013,45
+Kenya,2014,54
+Kenya,2015,51
+Kenya,2016,55
+Kenya,2017,52
+Kenya,2018,66
+Kenya,2019,71
+Kenya,2020,70
+Kenya,2021,68
+Kenya,2022,>95
+Kenya,2023,92
+Kenya,2024,81
+Kenya,2025,65
+Malawi,2012,5
+Malawi,2013,17
+Malawi,2014,22
+Malawi,2015,22
+Malawi,2016,36
+Malawi,2017,62
+Malawi,2018,>95
+Malawi,2019,77
+Malawi,2020,78
+Malawi,2021,82
+Malawi,2022,82
+Malawi,2023,87
+Malawi,2024,92
+Malawi,2025,88
+Mozambique,2010,33
+Mozambique,2011,37
+Mozambique,2012,31
+Mozambique,2013,31
+Mozambique,2014,38
+Mozambique,2015,41
+Mozambique,2016,43
+Mozambique,2017,48
+Mozambique,2018,56
+Mozambique,2019,59
+Mozambique,2020,60
+Mozambique,2021,64
+Mozambique,2022,71
+Mozambique,2023,74
+Mozambique,2024,73
+Mozambique,2025,73
+Nigeria,2010,14
+Nigeria,2011,15
+Nigeria,2012,13
+Nigeria,2013,12
+Nigeria,2014,14
+Nigeria,2015,25
+Nigeria,2016,30
+Nigeria,2017,33
+Nigeria,2018,31
+Nigeria,2019,48
+Nigeria,2020,37
+Nigeria,2021,29
+Nigeria,2022,22
+Nigeria,2023,34
+Nigeria,2024,30
+Nigeria,2025,51
+South Africa,2010,58
+South Africa,2011,56
+South Africa,2012,76
+South Africa,2013,63
+South Africa,2014,72
+South Africa,2015,94
+South Africa,2016,65
+South Africa,2017,82
+South Africa,2018,83
+South Africa,2019,87
+South Africa,2020,92
+South Africa,2021,95
+South Africa,2022,88
+South Africa,2023,92
+South Africa,2024,74
+South Africa,2025,71
+Tanzania,2010,32
+Tanzania,2011,40
+Tanzania,2012,38
+Tanzania,2013,36
+Tanzania,2014,48
+Tanzania,2015,48
+Tanzania,2016,49
+Tanzania,2017,45
+Tanzania,2018,51
+Tanzania,2019,49
+Tanzania,2020,66
+Tanzania,2021,54
+Tanzania,2022,78
+Tanzania,2023,72
+Tanzania,2024,69
+Tanzania,2025,66
+Uganda,2010,13
+Uganda,2011,38
+Uganda,2013,53
+Uganda,2014,6
+Uganda,2015,48
+Uganda,2016,40
+Uganda,2017,54
+Uganda,2018,53
+Uganda,2019,62
+Uganda,2020,70
+Uganda,2021,78
+Uganda,2022,79
+Uganda,2023,79
+Uganda,2024,85
+Uganda,2025,83
+Zambia,2010,25
+Zambia,2011,67
+Zambia,2012,73
+Zambia,2013,66
+Zambia,2014,43
+Zambia,2015,47
+Zambia,2016,49
+Zambia,2017,54
+Zambia,2018,57
+Zambia,2019,68
+Zambia,2020,71
+Zambia,2021,72
+Zambia,2022,70
+Zambia,2023,74
+Zambia,2024,>95
+Zambia,2025,41
+Zimbabwe,2010,9
+Zimbabwe,2011,17
+Zimbabwe,2012,29
+Zimbabwe,2013,45
+Zimbabwe,2014,45
+Zimbabwe,2015,50
+Zimbabwe,2016,63
+Zimbabwe,2017,60
+Zimbabwe,2018,60
+Zimbabwe,2019,56
+Zimbabwe,2020,74
+Zimbabwe,2021,>95
+Zimbabwe,2022,89
+Zimbabwe,2023,81
+Zimbabwe,2024,85
+Zimbabwe,2025,90

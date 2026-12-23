@@ -1,0 +1,174 @@
+country,year,eid_coverage,capped,value
+Cameroon,2010,25,False,25.0
+Cameroon,2011,33,False,33.0
+Cameroon,2012,40,False,40.0
+Cameroon,2013,38,False,38.0
+Cameroon,2014,48,False,48.0
+Cameroon,2015,44,False,44.0
+Cameroon,2016,71,False,71.0
+Cameroon,2017,70,False,70.0
+Cameroon,2018,79,False,79.0
+Cameroon,2019,74,False,74.0
+Cameroon,2020,70,False,70.0
+Cameroon,2021,64,False,64.0
+Cameroon,2022,71,False,71.0
+Cameroon,2023,69,False,69.0
+Cameroon,2024,49,False,49.0
+Cameroon,2025,40,False,40.0
+Ghana,2010,<1,True,1.0
+Ghana,2011,11,False,11.0
+Ghana,2012,9,False,9.0
+Ghana,2013,19,False,19.0
+Ghana,2014,16,False,16.0
+Ghana,2015,21,False,21.0
+Ghana,2016,32,False,32.0
+Ghana,2017,48,False,48.0
+Ghana,2018,57,False,57.0
+Ghana,2019,61,False,61.0
+Ghana,2020,45,False,45.0
+Ghana,2021,27,False,27.0
+Ghana,2022,27,False,27.0
+Ghana,2023,29,False,29.0
+Ghana,2024,28,False,28.0
+Ghana,2025,52,False,52.0
+Kenya,2010,67,False,67.0
+Kenya,2011,42,False,42.0
+Kenya,2012,43,False,43.0
+Kenya,2013,45,False,45.0
+Kenya,2014,54,False,54.0
+Kenya,2015,51,False,51.0
+Kenya,2016,55,False,55.0
+Kenya,2017,52,False,52.0
+Kenya,2018,66,False,66.0
+Kenya,2019,71,False,71.0
+Kenya,2020,70,False,70.0
+Kenya,2021,68,False,68.0
+Kenya,2022,>95,True,95.0
+Kenya,2023,92,False,92.0
+Kenya,2024,81,False,81.0
+Kenya,2025,65,False,65.0
+Malawi,2012,5,False,5.0
+Malawi,2013,17,False,17.0
+Malawi,2014,22,False,22.0
+Malawi,2015,22,False,22.0
+Malawi,2016,36,False,36.0
+Malawi,2017,62,False,62.0
+Malawi,2018,>95,True,95.0
+Malawi,2019,77,False,77.0
+Malawi,2020,78,False,78.0
+Malawi,2021,82,False,82.0
+Malawi,2022,82,False,82.0
+Malawi,2023,87,False,87.0
+Malawi,2024,92,False,92.0
+Malawi,2025,88,False,88.0
+Mozambique,2010,33,False,33.0
+Mozambique,2011,37,False,37.0
+Mozambique,2012,31,False,31.0
+Mozambique,2013,31,False,31.0
+Mozambique,2014,38,False,38.0
+Mozambique,2015,41,False,41.0
+Mozambique,2016,43,False,43.0
+Mozambique,2017,48,False,48.0
+Mozambique,2018,56,False,56.0
+Mozambique,2019,59,False,59.0
+Mozambique,2020,60,False,60.0
+Mozambique,2021,64,False,64.0
+Mozambique,2022,71,False,71.0
+Mozambique,2023,74,False,74.0
+Mozambique,2024,73,False,73.0
+Mozambique,2025,73,False,73.0
+Nigeria,2010,14,False,14.0
+Nigeria,2011,15,False,15.0
+Nigeria,2012,13,False,13.0
+Nigeria,2013,12,False,12.0
+Nigeria,2014,14,False,14.0
+Nigeria,2015,25,False,25.0
+Nigeria,2016,30,False,30.0
+Nigeria,2017,33,False,33.0
+Nigeria,2018,31,False,31.0
+Nigeria,2019,48,False,48.0
+Nigeria,2020,37,False,37.0
+Nigeria,2021,29,False,29.0
+Nigeria,2022,22,False,22.0
+Nigeria,2023,34,False,34.0
+Nigeria,2024,30,False,30.0
+Nigeria,2025,51,False,51.0
+South Africa,2010,58,False,58.0
+South Africa,2011,56,False,56.0
+South Africa,2012,76,False,76.0
+South Africa,2013,63,False,63.0
+South Africa,2014,72,False,72.0
+South Africa,2015,94,False,94.0
+South Africa,2016,65,False,65.0
+South Africa,2017,82,False,82.0
+South Africa,2018,83,False,83.0
+South Africa,2019,87,False,87.0
+South Africa,2020,92,False,92.0
+South Africa,2021,95,False,95.0
+South Africa,2022,88,False,88.0
+South Africa,2023,92,False,92.0
+South Africa,2024,74,False,74.0
+South Africa,2025,71,False,71.0
+Tanzania,2010,32,False,32.0
+Tanzania,2011,40,False,40.0
+Tanzania,2012,38,False,38.0
+Tanzania,2013,36,False,36.0
+Tanzania,2014,48,False,48.0
+Tanzania,2015,48,False,48.0
+Tanzania,2016,49,False,49.0
+Tanzania,2017,45,False,45.0
+Tanzania,2018,51,False,51.0
+Tanzania,2019,49,False,49.0
+Tanzania,2020,66,False,66.0
+Tanzania,2021,54,False,54.0
+Tanzania,2022,78,False,78.0
+Tanzania,2023,72,False,72.0
+Tanzania,2024,69,False,69.0
+Tanzania,2025,66,False,66.0
+Uganda,2010,13,False,13.0
+Uganda,2011,38,False,38.0
+Uganda,2013,53,False,53.0
+Uganda,2014,6,False,6.0
+Uganda,2015,48,False,48.0
+Uganda,2016,40,False,40.0
+Uganda,2017,54,False,54.0
+Uganda,2018,53,False,53.0
+Uganda,2019,62,False,62.0
+Uganda,2020,70,False,70.0
+Uganda,2021,78,False,78.0
+Uganda,2022,79,False,79.0
+Uganda,2023,79,False,79.0
+Uganda,2024,85,False,85.0
+Uganda,2025,83,False,83.0
+Zambia,2010,25,False,25.0
+Zambia,2011,67,False,67.0
+Zambia,2012,73,False,73.0
+Zambia,2013,66,False,66.0
+Zambia,2014,43,False,43.0
+Zambia,2015,47,False,47.0
+Zambia,2016,49,False,49.0
+Zambia,2017,54,False,54.0
+Zambia,2018,57,False,57.0
+Zambia,2019,68,False,68.0
+Zambia,2020,71,False,71.0
+Zambia,2021,72,False,72.0
+Zambia,2022,70,False,70.0
+Zambia,2023,74,False,74.0
+Zambia,2024,>95,True,95.0
+Zambia,2025,41,False,41.0
+Zimbabwe,2010,9,False,9.0
+Zimbabwe,2011,17,False,17.0
+Zimbabwe,2012,29,False,29.0
+Zimbabwe,2013,45,False,45.0
+Zimbabwe,2014,45,False,45.0
+Zimbabwe,2015,50,False,50.0
+Zimbabwe,2016,63,False,63.0
+Zimbabwe,2017,60,False,60.0
+Zimbabwe,2018,60,False,60.0
+Zimbabwe,2019,56,False,56.0
+Zimbabwe,2020,74,False,74.0
+Zimbabwe,2021,>95,True,95.0
+Zimbabwe,2022,89,False,89.0
+Zimbabwe,2023,81,False,81.0
+Zimbabwe,2024,85,False,85.0
+Zimbabwe,2025,90,False,90.0

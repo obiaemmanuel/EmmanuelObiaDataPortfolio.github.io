@@ -1,0 +1,6 @@
+{
+ "tags": "Python &bull; Credit Risk &bull; Finance &bull; Machine Learning",
+ "name": "Loan Default Risk Analysis",
+ "line2": "30,000 Credit Card Customers",
+ "card": "Uses payment records for 30,000 credit card customers in Taiwan to find who is likely to default. Two missed months was the clearest warning sign, and a simple model found half of all defaults in the riskiest fifth of customers."
+}

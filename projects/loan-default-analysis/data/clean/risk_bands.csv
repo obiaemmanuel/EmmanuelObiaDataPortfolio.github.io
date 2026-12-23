@@ -1,0 +1,6 @@
+band,size,sum,mean
+Lowest risk,6000,453,0.0755
+Low,6000,632,0.1053
+Medium,6000,948,0.158
+High,6001,1311,0.2185
+Highest risk,5999,3292,0.5488
